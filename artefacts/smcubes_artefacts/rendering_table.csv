@@ -1,0 +1,3 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_10.00,Derivatives: Trading and economic hedges,F_10.00,Derivatives: Trading and economic hedges,False,False,False,2026-03-01,9999-12-31
+FREEBIRD,F_10.00.dp,Data points Derivatives: Trading and economic hedges,F_10.00.dp,Data points Derivatives: Trading and economic hedges,False,False,False,2026-03-01,9999-12-31
